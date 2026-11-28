@@ -1,0 +1,6 @@
+{
+	"title": "AdminNeo",
+	"type": "servercontent",
+	"tags": ["fun", "sandbox"],
+	"ignore": ["*.md", "*.ps1", ".gigatool/*"]
+}
